@@ -20,6 +20,12 @@ Kalau tiga metode MCDM diberi data yang sama, apakah peringkatnya sama? Repo ini
 > Repo ini berisi **dokumentasi, ide, dan spesifikasi**. Implementasi kode menyusul
 > (lihat roadmap) - jadi jangan berharap bisa langsung dijalankan.
 
+## 📸 Preview
+
+![Preview Decision Matrix Lab](docs/preview-decision-matrix-lab.png)
+
+Ringkasan visual dari README.
+
 ## Rencana Fitur
 
 - Dataset studi kasus bersama
